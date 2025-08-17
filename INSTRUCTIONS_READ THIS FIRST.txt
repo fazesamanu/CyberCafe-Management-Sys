@@ -1,0 +1,24 @@
+INSTRUCTIONS FOR USING CYBER CAFE MANAGEMENT SYSTEM:-
+
+1. "MYSQL" and "Python" should be downloaded.If not downloaded, use the installer provided in the folder "INSTALLER_FOR_MYSQL-PYTHON" or 
+    download the newest version of MYSQL from: https://dev.mysql.com/downloads/installer/
+    and for python : https://www.python.org/downloads/
+    use the installer downloaded from these sites to install the latest version of MYSQL and Python.
+    Run the MYSQL-CONNECTOR-PYTHON to connect MYSQL with Python.
+
+2. Create a database named "ccms" in MYSQL.
+
+3. Enter the password of MYSQL in "CC1" and "CC2".
+
+4. First run the "CC1" file in Python. This will create the required tables in "ccms" database.
+
+5. "CC2" is the interface for the Cyber Cafe Management. This interface will run on Python. It will store the information entered in MYSQL 
+    
+    database named "ccms".
+
+6. Enter only Valid details, as Invalid details wont be accepted.
+
+PROJECT FILE IS INCLUDED.
+PROJECT DONE BY: 1. Samay Chourasia
+                 2. Rudra Bedarkar
+                 
